@@ -1,1 +1,0 @@
-How to deploy a docker for storm.
