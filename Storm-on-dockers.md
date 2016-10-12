@@ -70,9 +70,9 @@ Using *docker ps* to perform a quick heal check. If Docker is installed correctl
 You are now good to launch one zookeeper node on every machine like this:
 
 >docker -H tcp://dmir1:2375 run -d --restart=always -p 2181:2181 -p 2888:2888 -p 
->3888:3888 -v /var/lib/zookeeper:/var/lib/zookeeper -v zookeeper:/var/log/zookeeper --name zk1 baqend/zookeeper dmir1,dmir2,dmir3 1  
->docker -H tcp://dmir2:2375 run -d --restart=always -p 2181:2181 -p 2888:2888 -p 3888:3888 -v /var/lib/zookeeper:/var/lib/zookeeper -v zookeeper:/var/log/zookeeper --name zk2 baqend/zookeeper dmir1,dmir2,dmir3 2  
-docker -H tcp://dmir3:2375 run -d --restart=always -p 2181:2181 -p 2888:2888 -p 3888:3888 -v /var/lib/zookeeper:/var/lib/zookeeper -v zookeeper:/var/log/zookeeper --name zk3 baqend/zookeeper dmir1,dmir2,dmir3 3  
+>3888:3888 -v /var/lib/zookeeper:/var/lib/zookeeper -v /var/log/zookeeper:/var/log/zookeeper --name zk1 baqend/zookeeper dmir1,dmir2,dmir3 1  
+>docker -H tcp://dmir2:2375 run -d --restart=always -p 2181:2181 -p 2888:2888 -p 3888:3888 -v /var/lib/zookeeper:/var/lib/zookeeper -v /var/log/zookeeper:/var/log/zookeeper --name zk2 baqend/zookeeper dmir1,dmir2,dmir3 2  
+docker -H tcp://dmir3:2375 run -d --restart=always -p 2181:2181 -p 2888:2888 -p 3888:3888 -v /var/lib/zookeeper:/var/lib/zookeeper -v /var/log/zookeeper:/var/log/zookeeper --name zk3 baqend/zookeeper dmir1,dmir2,dmir3 3  
 
 Here we using [baqend/zookeeper](https://hub.docker.com/r/baqend/zookeeper/) image on the docker hub.
 By specifying the -H ... argument, we are able to launch the zookeeper containers on the different host machines. The -p commands expose the ports required by zookeeper per default. The two -v commands provide persistence in case of container failure by mapping the directories the zookeeper container uses to the corresponding host directories. The comma-separated list of hostnames tells zookeeper what servers are in the ensemble. This is the same for every node in the ensemble. The only variable is the zookeeper ID (second argument), because it is unique for every container.	
