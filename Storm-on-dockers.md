@@ -165,7 +165,7 @@ Last but most important , *--net stormnet* is necessary, because you spawn a new
 
 Killing the topology can either be done via the Storm web UI interactively or, assuming the running topology is called runningTopology, like this:
 
->docker run -it --rm baqend/storm  kill runningTopology
+>docker run -it --rm --net stormnet baqend/storm  kill runningTopology
 
 The host argument -H ... is not required here, because the statement stands on its own and has no file dependencies.
 
