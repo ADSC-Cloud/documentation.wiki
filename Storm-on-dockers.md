@@ -91,7 +91,7 @@ Here related to Docker exec command and the zookeeper service status command bin
 
 After you start the zookeeper service ,you need to start the swarm manager:
 
->docker run -d --restart=always \ --label role=manager \ -p 2376:2375 \ swarm 
+>docker run -d --restart=always --label role=manager -p 2376:2375 swarm 
 >manage zk://dmir1,dmir2,dmir3
 
 Now the Swarm cluster is running. However, we still have to tell the Docker client about it. So finally, you only have to make sure that all future docker run statements are directed to the Swarm manager container (which will do the scheduling) and not against the local Docker daemon:
@@ -118,7 +118,7 @@ The important part is the line with Status: Healthy for each node. If you obse
 
 First, create the overlay network stormnet. This network is guaranteed the mapping relationship between container and physical machine.you can reference [here](https://docs.docker.com/engine/userguide/networking/get-started-overlay/).
 
->docker network create --drive overlay stormnet  
+>docker network create --driver overlay stormnet  
 >docker network ls  
 
 This creates a network and detect if created successfully. If something goes wrong,maybe your swarm cluster is not running. It means that you should refer to the previous tutorial and guarantee every step is carefully finished.
