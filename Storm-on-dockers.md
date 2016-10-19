@@ -126,8 +126,7 @@ Now, let’s start storm components, including UI, nimbus and supervisor.
 
 First, start the UI:
 
->docker run -d --label cluster=storm --label role=ui -e constraint:server==manager >-e STORM_ZOOKEEPER_SERVERS=dmir1,dmir2,dmir3 --net stormnet --restart=always --
->name ui -p 8080:8080 baqend/storm ui
+>docker run -d --label cluster=storm --label role=ui -e constraint:server==manager -e STORM_ZOOKEEPER_SERVERS=dmir1,dmir2,dmir3 --net stormnet --restart=always --name ui -p 8080:8080 baqend/storm ui
 
 and the nimbus :
 
