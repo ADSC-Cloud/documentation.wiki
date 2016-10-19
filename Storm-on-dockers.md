@@ -111,7 +111,7 @@ You should see 3 running workers similar to this:
 
 The important part is the line with Status: Healthy for each node. If you observe something like Status: Pending or if not all nodes show up, even though you are not experiencing any errors elsewhere, try restarting the manager container like so:
 
->docker restart $(docker ps -a --no-trunc --filter "label=role=manager"
+>docker restart $(docker ps -a --no-trunc --filter "label=role=manager)
 
 
 #Setup the storm cluster 
