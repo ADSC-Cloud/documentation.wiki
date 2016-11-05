@@ -168,6 +168,17 @@ Killing the topology can either be done via the Storm web UI interactively or, a
 
 The host argument -H ... is not required here, because the statement stands on its own and has no file dependencies.
 
+#Topology Rebalance
+
+Topology rebalance can either be done via the Storm web UI interactively or, assuming the running topology is called runningTopology, like this:
+
+>docker run -it --rm –net stormnet baqend/storm  rebalance runningTopology -n arg
+
+or:
+
+>docker exec -it nimbus storm rebalance runningTopology -n arg
+
+Of course , we need enough slot to support this operation.
 
 #Shutting down the storm cluster
 
