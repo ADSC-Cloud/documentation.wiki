@@ -1,4 +1,4 @@
-I have implemented GPU-Aware Scheduler based on Resource-Aware Scheduler.
+I have implemented GPU-Aware Scheduler based on Resource-Aware Scheduler. Now the user can specify their gpu resource requirement when writing their topology and the system will scheduler the topology properly such that the gpu resource requirement can be meet.
 
 The source code is available at [here](https://github.com/wangli1426/gpu-aware-storm).
 
