@@ -12,4 +12,7 @@ We assume that you have already understood the architecture and basic concepts, 
 
 ## Third week
 
-How does scheduler work in Heron.
+1. Heron Scheduler
+2. Heron Container
+
+There is no document found for Heron's scheduler and container. 
