@@ -12,10 +12,9 @@ We assume that you have already understood the architecture and basic concepts, 
 
 ## Third week
 
-1. Heron Scheduler
-2. Heron Container
+1. Heron Scheduler interface and its implementation, i.e., Aurora, Local, Mesos Cluster Locally, Slurm Cluster, YARN Cluster
 
-There is no document found for Heron's scheduler and container. 
+There is no detailed documents found for Heron's scheduler and container. 
 
 ## Fourth week
 
