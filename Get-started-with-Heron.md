@@ -16,3 +16,9 @@ We assume that you have already understood the architecture and basic concepts, 
 2. Heron Container
 
 There is no document found for Heron's scheduler and container. 
+
+## Fourth week
+
+1. The data structure and workflow of an Heron ``Executor``;
+2. The structure and workflow of ``Stream Manager``;
+3. How grouping is decoupled from ``Executor`` in Heron.
