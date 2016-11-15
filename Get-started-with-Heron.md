@@ -2,8 +2,8 @@ We assume that you have already understood the architecture and basic concepts, 
 
 ## First week
 
-1. [Architecture overview of Heron](http://twitter.github.io/heron/docs/concepts/architecture/)
-2. [Heron journal paper](http://sites.computer.org/debull/A15dec/p15.pdf).
+1. Understand the [Architecture overview of Heron](http://twitter.github.io/heron/docs/concepts/architecture/)
+2. Read [Heron journal paper](http://sites.computer.org/debull/A15dec/p15.pdf).
 
 ## Second week
 
