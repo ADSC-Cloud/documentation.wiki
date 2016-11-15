@@ -1,3 +1,5 @@
+We assume that you have already understood the architecture and basic concepts, e.g., stream, topology, of Apache Storm.
+
 ## First week
 
 1. [Architecture overview of Heron](http://twitter.github.io/heron/docs/concepts/architecture/)
