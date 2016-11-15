@@ -14,10 +14,12 @@ We assume that you have already understood the architecture and basic concepts, 
 
 1. Heron Scheduler interface and its implementation, i.e., Aurora, Local, Mesos Cluster Locally, Slurm Cluster, YARN Cluster
 
-There is no detailed documents found for Heron's scheduler and container. 
+There is no detailed documents found that give a high level description to Heron's scheduler and container. 
 
 ## Fourth week
 
 1. The data structure and workflow of an Heron ``Executor``;
 2. The structure and workflow of ``Stream Manager``;
 3. How grouping is decoupled from ``Executor`` in Heron.
+
+
