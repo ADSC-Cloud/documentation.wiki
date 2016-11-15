@@ -1,0 +1,13 @@
+## First week
+
+1. [Architecture overview of Heron](http://twitter.github.io/heron/docs/concepts/architecture/)
+2. [Heron journal paper](http://sites.computer.org/debull/A15dec/p15.pdf).
+
+## Second week
+
+1. [Write a heron topology](http://twitter.github.io/heron/docs/developers/java/topologies/).
+2. [Run a topology in local mode](http://twitter.github.io/heron/docs/getting-started/).
+
+## Third week
+
+How does scheduler work in Heron.
