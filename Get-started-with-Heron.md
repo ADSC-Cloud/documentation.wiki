@@ -2,7 +2,7 @@ We assume that you have already understood the architecture and basic concepts, 
 
 ## First week
 
-### Get a high view of Heron
+### Get a high-level view of Heron
 
 1. Understand the [Architecture overview of Heron](http://twitter.github.io/heron/docs/concepts/architecture/)
 2. Read [Heron journal paper](http://sites.computer.org/debull/A15dec/p15.pdf).
